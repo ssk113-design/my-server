@@ -1,0 +1,19 @@
+{
+  "name": "my-first-server",
+  "version": "1.0.0",
+  "description": "Barlukov Michael",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Barlukov Mikhail",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
